@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CLIMA MUNDI</title>
+    <link rel="stylesheet" href="styleCLIMA.css">
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html">HOME</a>
+        </nav>
+    </header>
+    <center>
+        <br>
+        <br>
+        <div>
+            <h1>Previsão do Tempo</h1>
+            <p>Digite o nome da cidade</p>
+            <input type="text" id="city">
+            <button onclick="getWeather()">Pesquisar</button>
+            <p id="temperatura">Aguardando...</p>
+        </div>
+        
+    <script src="scriptCLIMA.js"></script>
+    </center>
+</body>
+</html>
